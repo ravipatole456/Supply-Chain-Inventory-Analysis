@@ -54,6 +54,8 @@ Developed an interactive Inventory Analytics Dashboard using Microsoft Excel.
 - Category
 - Warehouse ID
 
+- https://github.com/ravipatole456/Supply-Chain-Inventory-Analysis/blob/main/Excel/Inventory_Analytics.png
+
 ### 2. SQL – Database Operations
 
 Used SQL to perform database-related operations on the supply chain datasets.
