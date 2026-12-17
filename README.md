@@ -59,6 +59,8 @@ Developed an interactive inventory dashboard using Microsoft Excel.
 
 **Project Files:** [Excel Folder](Excel/)
 
+<img width="1866" height="906" alt="Inventory_Analytics" src="https://github.com/user-attachments/assets/d190ed43-47d0-439a-9054-aa452b3f91c8" />
+
 ---
 
 ## 2. SQL – Database Operations
@@ -119,6 +121,8 @@ A separate Date table was also created for time-based analysis.
 - Warehouse City
 
 **Project Files:** [Power BI Folder](PowerBI/)
+
+<img width="1727" height="916" alt="Supply_Chain_Tower" src="https://github.com/user-attachments/assets/a9bbc526-116f-48fb-a269-1c97e4df1955" />
 
 ---
 
