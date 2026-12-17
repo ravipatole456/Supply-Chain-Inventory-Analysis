@@ -114,6 +114,8 @@ A separate Date table was also created for time-based analysis.
 - Customer Region
 - Warehouse City
 
+- https://github.com/ravipatole456/Supply-Chain-Inventory-Analysis/tree/main/PowerBI
+
 - <img width="1727" height="916" alt="Supply_Chain_Tower" src="https://github.com/user-attachments/assets/2766f995-4a33-4ff2-a79b-b887a55090a5" />
 
 
