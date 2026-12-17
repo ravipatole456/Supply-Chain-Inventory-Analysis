@@ -70,6 +70,8 @@ Used SQL to perform database-related operations on the supply chain datasets.
 - Created stored procedures for loading data into tables.
 - Worked with supply chain datasets for database management and analysis.
 
+- https://github.com/ravipatole456/Supply-Chain-Inventory-Analysis/tree/main/Mysql
+
 ### 3. Supply Chain Control Tower – Power BI
 
 Developed an interactive Power BI dashboard to monitor important supply chain operations.
