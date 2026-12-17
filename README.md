@@ -54,7 +54,8 @@ Developed an interactive Inventory Analytics Dashboard using Microsoft Excel.
 - Category
 - Warehouse ID
 
-- https://github.com/ravipatole456/Supply-Chain-Inventory-Analysis/blob/main/Excel/Inventory_Analytics.png
+<img width="1866" height="906" alt="Inventory_Analytics" src="https://github.com/user-attachments/assets/7c2ff8b8-3045-4016-992e-0b3fbe4c1569" />
+
 
 ### 2. SQL – Database Operations
 
@@ -109,6 +110,9 @@ A separate Date table was also created for time-based analysis.
 - Customer Region
 - Warehouse City
 
+- <img width="1727" height="916" alt="Supply_Chain_Tower" src="https://github.com/user-attachments/assets/2766f995-4a33-4ff2-a79b-b887a55090a5" />
+
+
 ## Data Preparation & Analysis
 
 - Imported and cleaned CSV datasets.
@@ -136,8 +140,3 @@ Developed an end-to-end Supply Chain Analytics project combining Excel-based inv
 
 The project demonstrates practical skills in data cleaning, data transformation, SQL, data modeling, DAX, inventory analysis, and business intelligence.
 
-## Technologies Used
-
-**Excel | Power Query | SQL | Power BI | DAX**
-
-**Project Category:** Supply Chain Analytics | Inventory Analytics | Business Intelligence
