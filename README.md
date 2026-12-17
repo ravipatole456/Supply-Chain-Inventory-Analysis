@@ -54,6 +54,8 @@ Developed an interactive Inventory Analytics Dashboard using Microsoft Excel.
 - Category
 - Warehouse ID
 
+- https://github.com/ravipatole456/Supply-Chain-Inventory-Analysis/tree/main/Excel
+
 <img width="1866" height="906" alt="Inventory_Analytics" src="https://github.com/user-attachments/assets/7c2ff8b8-3045-4016-992e-0b3fbe4c1569" />
 
 
